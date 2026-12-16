@@ -11,6 +11,7 @@ I turn product ideas into shipped software by writing clear specs and directing 
 - [App Store](https://apps.apple.com/app/measured-size/id6821079398) (iPhone and iPad)
 - [Free bra size calculator](https://measuredsize.com/bra-size-calculator.html), installable on a phone
 - [Free Fit API and MCP server](https://measuredsize.com/how-it-works.html#api) for AI agents, listed in [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/1429)
+- [Public project board](https://github.com/users/Dan-Brenda/projects/1): releases, bugs and next work
 
 ## How I work
 
