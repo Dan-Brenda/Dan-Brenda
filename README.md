@@ -1,6 +1,6 @@
 # Daniel Brenda
 
-I coordinate projects, run operations and use AI to get work done faster. I've spent five years running operations for a service business and two years running the analysis and proposals on every solar project at JKB Energy. I also founded two live products, Measured Size and Taurly, by writing clear specs and directing AI coding agents to build against them. I'm looking for project coordination, operations and implementation roles.
+I coordinate projects, run operations and use AI to get work done faster. I've spent five years running operations for a service business and two years running the analysis and proposals on every solar project at JKB Energy. I also founded two live products, Measured Size and Taurly, by writing clear specs and directing AI coding agents to build against them, and built a SQL and Power BI dashboard on my own trade history. I'm looking for project coordination, operations and implementation roles.
 
 ## What I'm building
 
@@ -12,6 +12,8 @@ I coordinate projects, run operations and use AI to get work done faster. I've s
 - [Free bra size calculator](https://measuredsize.com/bra-size-calculator.html), installable on a phone
 - [Free Fit API and MCP server](https://measuredsize.com/how-it-works.html#api) for AI agents, listed in [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/1429)
 - [Public project board](https://github.com/users/Dan-Brenda/projects/1): releases, bugs and next work
+
+**[Trading Performance Dashboard](https://github.com/Dan-Brenda/trading-performance-dashboard)**: 2,416 of my own prop-firm trades, cleaned and reconciled in PostgreSQL to the firm's records for all 21 accounts, then turned into a Power BI report that answers seven business questions. One trade type, 7.5% of trades, produced more than the entire net result. [Case study](https://dan-brenda.github.io/trading-dashboard.html)
 
 **[Taurly](https://taurly.com)**: see how your money really did. A privacy-first web app that shows traders and investors their real results from their own broker files, read on the device and never uploaded.
 
