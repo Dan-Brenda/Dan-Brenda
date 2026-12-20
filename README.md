@@ -1,6 +1,6 @@
 # Daniel Brenda
 
-I turn product ideas into shipped software by writing clear specs and directing AI coding agents to build against them. My current product, Measured Size, is live in the Chrome Web Store, Firefox Add-ons and the App Store. I'm looking for product manager and AI implementation roles.
+I coordinate projects, run operations and use AI to get work done faster. I've spent five years running operations for a service business and two years running the analysis and proposals on every solar project at JKB Energy. I also founded two live products, Measured Size and Taurly, by writing clear specs and directing AI coding agents to build against them. I'm looking for project coordination, operations and implementation roles.
 
 ## What I'm building
 
@@ -12,6 +12,8 @@ I turn product ideas into shipped software by writing clear specs and directing 
 - [Free bra size calculator](https://measuredsize.com/bra-size-calculator.html), installable on a phone
 - [Free Fit API and MCP server](https://measuredsize.com/how-it-works.html#api) for AI agents, listed in [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/1429)
 - [Public project board](https://github.com/users/Dan-Brenda/projects/1): releases, bugs and next work
+
+**[Taurly](https://taurly.com)**: see how your money really did. A privacy-first web app that shows traders and investors their real results from their own broker files, read on the device and never uploaded.
 
 ## How I work
 
