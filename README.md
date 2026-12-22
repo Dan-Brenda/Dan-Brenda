@@ -15,6 +15,8 @@ I coordinate projects, run operations and use AI to get work done faster. I've s
 
 **[Trading Performance Dashboard](https://github.com/Dan-Brenda/trading-performance-dashboard)**: 2,416 of my own prop-firm trades, cleaned and reconciled in PostgreSQL to the firm's records for all 21 accounts, then turned into a Power BI report that answers seven business questions. One trade type, 7.5% of trades, produced more than the entire net result. [Case study](https://dan-brenda.github.io/trading-dashboard.html)
 
+**[Solar Offset Analyzer](https://github.com/Dan-Brenda/solar-offset-analyzer)**: a Python and SQL model, written by AI coding agents under my direction, that rebuilds a home's electric bill hour by hour under California's NEM 3.0. Tested the average-bill shortcut many solar calculators use on 232 modeled San Diego homes: it landed within 10% of the hour-by-hour answer for 1 home in 4. [Case study](https://dan-brenda.github.io/solar-offset-analyzer.html) | [Live app](https://solar-offset-analyzer.streamlit.app)
+
 **[Taurly](https://taurly.com)**: see how your money really did. A privacy-first web app that shows traders and investors their real results from their own broker files, read on the device and never uploaded.
 
 ## How I work
